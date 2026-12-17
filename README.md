@@ -1,16 +1,13 @@
-## Hi there 👋
+# Rahman Tirta Anugrah — Custom WordPress Developer
 
-<!--
-**tirtasadewa555-eng/tirtasadewa555-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+329 projects since 2018, based in Tangerang, Indonesia (GMT+7), open to remote roles.
 
-Here are some ideas to get you started:
+I build custom WordPress themes and plugins without third-party plugin dependencies:
+member systems with QRIS payments, REST API integrations, custom dashboards,
+booking systems, and AI chatbot integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interactive CV (talk to my avatar, run a live coding test): https://tirtasadewa.cv/?lang=en
+- Remote WordPress Developer from Indonesia: https://tirtasadewa.cv/remote-wordpress-developer-indonesia/
+- WordPress Plugin Developer: https://tirtasadewa.cv/wordpress-plugin-developer/
+- WordPress Member System + QRIS Developer: https://tirtasadewa.cv/wordpress-member-system-qris-developer/
+- LinkedIn: https://www.linkedin.com/in/tirta-sadewa/
